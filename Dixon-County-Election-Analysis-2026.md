@@ -365,4 +365,4 @@ Final findings are pending the county's response. Until then, the patterns in th
 
 ---
 
-*DRAFT — PRELIMINARY — HELD FOR APPROVAL / NOT FOR PUBLICATION. Dixon County only. 2026 figures are unofficial (final = false) and marked \*. Style-level aggregate totals only, not a cast vote record. No voter IDs or individual voter names exist in the Dixon export.*
+*PRELIMINARY — UNOFFICIAL 2026 RESULTS (final = false) — PENDING COUNTY RESPONSE. Dixon County only. 2026 figures are unofficial (final = false) and marked \*. Style-level aggregate totals only, not a cast vote record. No voter IDs or individual voter names exist in the Dixon export.*
